@@ -7,9 +7,9 @@
   * CI tool: we can use "AppVeyor" to do builds; create NuGet packages is easier
   * Add all Repository classes to the IoC container
   * Remove the WacDbContext class
-  * Unit tests
-  * Code coverage tracking
+  * Code coverage tracking (investigation task)
 * BaseControllers for WebApi (Listing and Editing)
+* Unit tests
 * ErrorHandling in WebApi
 * Enable Logging in the framework
 * Different Middlewares for Asp.Net Core applications 
