@@ -4,10 +4,11 @@
   * Mismatches with Namespaces
   * Locking of dictionary (or ConcurrentDictionary)
   * Transactions: expose nested transactions via UoW (check internet)
-  * CI tool: we can use "AppVeyor" to do builds; create NuGet packages is easier
+  * CI tool: we can use "AppVeyor" to do builds; create NuGet packages is easier (Yury)
   * Add all Repository classes to the IoC container
   * Remove the WacDbContext class
   * Code coverage tracking (investigation task)
+  * Meeting notes in Google doc
 * BaseControllers for WebApi (Listing and Editing)
 * Unit tests
 * ErrorHandling in WebApi
