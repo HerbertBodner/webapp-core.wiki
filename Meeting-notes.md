@@ -1,13 +1,15 @@
 
 2017-08-21:
-* Follow up from last time
+* Follow up from last time (create tasks)
   * Mismatches with Namespaces
   * Locking of dictionary (or ConcurrentDictionary)
   * Transactions: expose nested transactions via UoW (check internet)
   * CI tool: we can use "AppVeyor" to do builds; create NuGet packages is easier
   * Add all Repository classes to the IoC container
+  * Remove the WacDbContext class
 * BaseControllers for WebApi (Listing and Editing)
 * ErrorHandling in WebApi
+* Enable Logging in the framework
 * Different Middlewares for Asp.Net Core applications 
 * Template management
 
