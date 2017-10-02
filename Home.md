@@ -1,7 +1,10 @@
 ### Welcome to the webapp-core wiki!
 
+#### Documentation
 Documentation can be found [here](https://herbertbodner.github.io/webapp-core/)
 
+
+#### Features
 Following features are planned:
 * Authentication
   * External (with Google, Fb, Twitter)
